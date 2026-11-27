@@ -1,5 +1,5 @@
 # ishchi_bot
 ## Bu bot sizga ish topib bera oladi 
-**ish topish** 
+**ishni sizga qaamday topadi** 
  - sizning yo'nalishingizni aniqlab ish topadi
    

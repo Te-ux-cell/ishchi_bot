@@ -9,6 +9,7 @@
  - siz oldin ishlagan joyingizga qarab va istajga qarab topib beradi
  - sizga eng yaqin ish joylarni ko'rsatadi
  - sizga ishlar ro'yxatini ko'rsatadi
+ - ro'yxatdan o'zingizga maqulini tanlang 
 
    ISHGA TUSHURISH TARTIBI
    
